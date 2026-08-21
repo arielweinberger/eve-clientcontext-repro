@@ -1,0 +1,13 @@
+{
+  "name": "eve-clientcontext-repro",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "24.x"
+  },
+  "dependencies": {
+    "eve": "0.42.0",
+    "ai": "^7.0.58",
+    "zod": "^4.4.3"
+  }
+}
